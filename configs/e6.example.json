@@ -1,0 +1,11 @@
+{
+  "leader_ip": "",
+  "follower_ip": "",
+  "front_index": 0,
+  "wrist_serial": "",
+  "server_host": "",
+  "server_port": 8006,
+  "server_path": "",
+  "robot_config": "dobot",
+  "task": ""
+}
